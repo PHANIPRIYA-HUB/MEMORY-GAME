@@ -1,0 +1,41 @@
+body{
+    text-align: center;
+}
+.btn{
+    height:200px;
+    width:200px;
+    border: 1px solid black;
+    border-radius:20%;
+    margin: 3rem;
+}
+.box{
+    display:flex;
+    justify-content: center;
+}
+.red{
+    background-color: rgb(250, 47, 47);
+}
+.green{
+    background-color: rgb(17, 249, 17);
+}
+.orange{
+    background-color: rgb(255, 145, 0);
+}
+.blue{
+    background-color:rgb(0, 106, 255);
+}
+.flash{
+    background-color:rgb(186, 251, 239);
+}
+.userflsh{
+    background-color: black;
+}
+h4{
+    color: green;
+    position:fixed;
+    bottom:20px;
+    right:20px;
+}
+h1,h2{
+    color:green;
+}
